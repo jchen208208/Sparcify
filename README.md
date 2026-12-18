@@ -1,8 +1,8 @@
-# SPARCify
+# Sparcify
 
 <img width="485" height="400" alt="SPARC" src="https://github.com/user-attachments/assets/b5467583-4feb-4fdb-be22-021c79f3054c" />
 
-SPARCify is a gesture controller for music. You wave your hand over it to skip a song, pause, or change the volume. We built it for when grabbing your phone is annoying or unsafe, mostly for changing music while driving.
+Sparcify is a gesture controller for music. You wave your hand over it to skip a song, pause, or change the volume. We built it for when grabbing your phone is annoying or unsafe, mostly for changing music while driving.
 
 It's an ESP32 on a PCB we designed, with a time-of-flight distance sensor, an 8-LED strip and a LiPo battery, inside a 3D-printed case.
 
