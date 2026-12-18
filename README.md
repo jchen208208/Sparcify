@@ -84,7 +84,3 @@ The workaround was holding a jumper wire from the ESP32's IO0 pad to a ground pa
 - Real battery reporting. The firmware already converts the battery voltage to a percentage, but the battery pin on the PCBs is still a placeholder, so the number your phone shows isn't real yet.
 - Finish PCB v3.
 - A pairing gesture, so switching devices doesn't mean going into Bluetooth settings.
-
-## License
-
-MIT
